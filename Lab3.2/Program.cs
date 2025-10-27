@@ -7,7 +7,6 @@ namespace Lab3._2
         static void Main(string[] args)
         {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
-            Console.WriteLine("Лабораторна робота 3.2. Варіант 1: Студент\n");
 
             Student s1 = new Student("T1001", "Петренко Петро Петрович", 2005, "IT-11", 2);
             Student s2 = new Student("T1002", "Іваненко Іван Іванович", 2006, "KN-12", 1);
@@ -96,13 +95,11 @@ namespace Lab3._2
             studentList.Remove(s2);
             Console.WriteLine("Видалення s2. Залишилось елементів: " + studentList.Count);
 
-            Console.WriteLine("\n--- Порівняння поведінки (Завдання 2) ---");
+            Console.WriteLine("\n--- Порівняння поведінки ---");
             Console.WriteLine("1. Масив (Student[]): Фіксований розмір. 'Видалення' незручне. Швидкий доступ за індексом. Типізований.");
             Console.WriteLine("2. ArrayList: Динамічний розмір. Зберігає 'object'. НЕ типізований. Потребує 'боксінгу' і 'анбоксінгу'. Потрібне явне приведення типів. Вважається застарілим.");
             Console.WriteLine("3. List<T> (List<Student>): Динамічний розмір. Типізований (безпечний). Немає боксінгу/анбоксінгу. Найкращий варіант.");
 
-
-            Console.WriteLine("\n========== ЗАВДАННЯ 4: СОРТУВАННЯ ТА ІТЕРАТОР ==========");
             Console.WriteLine("\n--- Демонстрація сортування (List<T>) ---");
 
             studentList.Add(new Student("T1004", "Авраменко Адам Адамович", 2007, "FI-11", 1));
@@ -119,7 +116,7 @@ namespace Lab3._2
             foreach (var s in studentList) Console.WriteLine(s);
 
 
-            Console.WriteLine("\n--- Демонстрація Бінарного Дерева (Завдання 3) ---");
+            Console.WriteLine("\n--- Демонстрація Бінарного Дерева---");
 
             BinaryTree<Student> studentTree = new BinaryTree<Student>();
 
@@ -128,8 +125,7 @@ namespace Lab3._2
             studentTree.Add(s3);
             studentTree.Add(new Student("T1004", "Авраменко Адам Адамович", 2007, "FI-11", 1));
 
-            Console.WriteLine("\n--- Демонстрація Ітератора (Завдання 4) ---");
-            Console.WriteLine("Обхід дерева у ПРЯМОМУ ПОРЯДКУ (Preorder) за допомогою 'foreach':");
+            Console.WriteLine("\n--- Демонстрація Ітератора ---");
             foreach (Student s in studentTree)
             {
                 Console.WriteLine(s);
